@@ -1,0 +1,33 @@
+{
+  "site_title": "Portafolio de Purvaa",
+
+  "nav_home": "Inicio",
+  "nav_about": "Sobre mí",
+  "nav_services": "Servicios",
+  "nav_projects": "Proyectos",
+  "nav_contact": "Contáctame",
+
+  "intro_hi": "Hola, mi nombre es",
+  "intro_passion": "y soy una apasionada",
+
+  "btn_resume": "Descargar CV",
+  "btn_github": "Visitar Github",
+
+  "exp_title_small": "Lo que he hecho hasta ahora",
+  "exp_title_big": "Experiencia",
+
+  "exp1_title": "Certificación en Desarrollo Frontend",
+  "exp1_desc": "Completé una certificación en desarrollo frontend de Reliance Foundation.",
+
+  "exp2_title": "Proyecto Clon de Amazon",
+  "exp2_desc": "Construí un clon de Amazon enfocado en diseño UI y habilidades frontend.",
+
+  "exp3_title": "Pasantía AICTE Microsoft",
+  "exp3_desc": "Completé la pasantía virtual de AICTE–Microsoft con experiencia en IA y computación en la nube.",
+
+  "exp4_title": "Asistente de Salud con IA",
+  "exp4_desc": "Desarrollé un asistente de salud con IA capaz de brindar información médica y consejos usando NLP.",
+
+  "footer_title": "Portafolio de Desarrolladora de Purvaa",
+  "footer_rights": "© www.purvaaportfolio.com | Todos los derechos reservados"
+}

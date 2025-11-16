@@ -1,0 +1,33 @@
+{
+  "site_title": "Purvaa's Portfolio",
+
+  "nav_home": "Home",
+  "nav_about": "About",
+  "nav_services": "Services",
+  "nav_projects": "Projects",
+  "nav_contact": "Contact Me",
+
+  "intro_hi": "Hi, My name is",
+  "intro_passion": "and I am a passionate",
+
+  "btn_resume": "Download Resume",
+  "btn_github": "Visit Github",
+
+  "exp_title_small": "What I have done so far",
+  "exp_title_big": "Experience",
+
+  "exp1_title": "Frontend Development Certification",
+  "exp1_desc": "Completed Frontend Development Certification from Reliance Foundation, covering essential web development technologies and best practices.",
+
+  "exp2_title": "Amazon Clone Project",
+  "exp2_desc": "Built an Amazon Clone website focusing on UI design, components, and frontend web development skills.",
+
+  "exp3_title": "AICTE Microsoft Internship",
+  "exp3_desc": "Completed the AICTE–Microsoft Virtual Internship, gaining hands-on experience with cloud computing, AI tools, and real-world projects.",
+
+  "exp4_title": "AI Powered Health Assistant",
+  "exp4_desc": "Developed an AI-powered Health Assistant providing symptom insights, health tips, and medical guidance using NLP.",
+
+  "footer_title": "Purvaa's Developer Portfolio",
+  "footer_rights": "© www.purvaaportfolio.com | All rights reserved"
+}
